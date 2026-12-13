@@ -226,7 +226,7 @@ h1 {
 .letter-content p {
   font-size: 20px;
   line-height: 1.9;
-  text-align: justify;
+  text-align: left;
   color: var(--tertiary-color);
 }
 
